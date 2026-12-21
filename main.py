@@ -3,10 +3,10 @@
 import os
 
 ENTRY = """Good Girl, inspired-by, as a pump gel: scent is pre-solubilised, then folded into aloe gel, for a measured pump dose.
-Makes 50.00 g, 4% fragrance. Weigh on a 0.01 g scale.
-Base: pre-preserved cosmetic aloe vera gel 44.50 g, vegetable glycerin 2.00 g, polysorbate 20 1.50 g.
-Fragrance oils (2.00 g): almond 0.30 g, coffee 0.25 g, tuberose 0.35 g, jasmine sambac 0.30 g, tonka bean 0.30 g, cacao 0.20 g, vanilla 0.30 g.
-Method: 1) Clean, dry pump, spoon and cups. 2) Stir oils into polysorbate 20 until clear; cover, rest 24 hours. 3) Stir glycerin into gel. 4) Fold scent mix in slowly by spoon; do not whisk (air thins gel). 5) Fill pump, label name/date, cure 3-5 days dark; roll daily. Test one pump on a strip, then skin.
+Makes 50.00 g, 3% fragrance. Weigh on a 0.01 g scale.
+Base: pre-preserved cosmetic aloe vera gel 43.50 g, vegetable glycerin 2.00 g, polysorbate 20 3.00 g.
+Fragrance oils (1.50 g): almond 0.25 g, coffee 0.20 g, tuberose 0.25 g, jasmine sambac 0.20 g, tonka bean 0.20 g, cacao 0.15 g, vanilla 0.25 g.
+Method: 1) Clean, dry pump, spoon and cups. 2) Stir oils into polysorbate 20 (2:1 solubiliser ratio, stays clear) until clear; cover, rest 24 hours. 3) Stir glycerin into gel. 4) Fold scent mix in slowly by spoon; do not whisk (air thins gel). 5) Fill pump, label name/date, cure 3-5 days dark; roll daily. Test one pump on a strip, then skin.
 Safety: add no water; use within 4 weeks; discard if it changes. Patch-test 24 hours on inner elbow; stop if irritation. Avoid eyes, broken skin, children and flames. Obey supplier IFRA limits; reduce fragrance if any is lower.
 """
 
