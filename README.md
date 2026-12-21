@@ -10,7 +10,8 @@ A Good Girl-inspired kitchen perfumery entry as an aloe gel perfume in a
 pump bottle. The almond, coffee, tuberose, jasmine sambac, tonka bean,
 cacao and vanilla scent is pre-solubilised in polysorbate 20, rested
 24 hours, then folded gently into pre-preserved aloe vera gel for a
-measured pump dose (50.00 g total, 4% fragrance, 3-5 day cure).
+measured pump dose (50.00 g total, 3% fragrance, 2:1 polysorbate 20 to
+fragrance oils so the gel stays clear, 3-5 day cure).
 
 ## How to run
 
